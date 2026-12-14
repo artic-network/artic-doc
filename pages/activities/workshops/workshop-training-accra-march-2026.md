@@ -6,7 +6,7 @@ toc: false
 permalink: /workshops/accra_march_2026
 folder: workshops
 icon: /images/workshops/workshop-training-accra-march-2026-flier.png
-status: open
+status: closed
 tags: [workshop]
 ---
                                
