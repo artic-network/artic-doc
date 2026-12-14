@@ -38,60 +38,6 @@ On completion of the course, participants can expect to be able to:
 * Process raw sequencing data through bioinformatics pipelines, interpret the quality control outputs, and generate reports
 * Understand the components of a phylogenetic tree and interpret phylogenetic trees and epidemiological data
 
-[//]: # (### ***Tentative agenda***)
-
-[//]: # (## ARTIC Workshop Schedule)
-
-[//]: # ()
-[//]: # (| Session | Time | Day 1 - Thursday | Day 2 - Friday | Day 3 - Saturday | | Day 4 - Monday | Day 5 - Tuesday |)
-
-[//]: # (|---------|------|------------------|----------------|------------------|---|----------------|-----------------|)
-
-[//]: # (| | 08:30 | Arrival | Arrival | Arrival | | Arrival | Arrival |)
-
-[//]: # (| **AM 1** | 09:00 | Introductions - ARTIC, Instructors & participants | Overview of next steps in lab protocol | Demo/showcase of ONT flow cells, MinION, MinKNOW, EPI2ME | | Intro to phylogenetics and phylodynamics | Recap of the week |)
-
-[//]: # (| | 09:30 | Introduction to course, course overview | Theory of SPRI, EP, barcoding | *&#40;continued&#41;* | | *&#40;continued&#41;* | Computational analysis wrap up and Discussion |)
-
-[//]: # (| | 10:00 | Real world data talk | *&#40;continued&#41;* | *&#40;continued&#41;* | | *&#40;continued&#41;* | *&#40;continued&#41;* |)
-
-[//]: # (| **Break** | 10:40 | | | | | | |)
-
-[//]: # (| **AM 2** | 11:00 | Introduction to genomic epidemiology | Intro to lab in a suitcase | Lab session 4 &#40;adapter ligation, cleanup, library prep, flow cell checks, priming, loading&#41; | | Overview of ARTIC bioinformatics &#40;fieldbioinformatics, Amplicon-nf, other tools&#41; | Discussion session 1: Result interpretation, deriving actionable epidemiological insights, conducting phylogenetic analyses |)
-
-[//]: # (| | 11:30 | *&#40;continued&#41;* | Lab session 2 &#40;PCR pooling, cleanup, quantification&#41; | *&#40;continued&#41;* | | *&#40;continued&#41;* | *&#40;continued&#41;* |)
-
-[//]: # (| | 12:00 | Intro to nanopore sequencing and ARTIC protocol overview | *&#40;continued&#41;* | *&#40;continued&#41;* | | Computational session 1 &#40;Running amplicon-nf&#41; | *&#40;continued&#41;* |)
-
-[//]: # (| | 12:30 | *&#40;continued&#41;* | *&#40;continued&#41;* | *&#40;continued&#41;* | | *&#40;continued&#41;* | *&#40;continued&#41;* |)
-
-[//]: # (| **Lunch** | 13:00 | | | | | | |)
-
-[//]: # (| | 13:30 | | | | | | |)
-
-[//]: # (| **PM 1** | 14:00 | Principles of safe sample handling, H&S, extraction of viral nucleic acids, RT-PCR | Lab session 3 &#40;EP, Barcoding, cleanup&#41; | Lab session 4 cont'd | | Computational session 2 &#40;going through results, SNP calling, building a tree, other analyses&#41; | Discussion session 2: BEAST/Phylodynamics Demo |)
-
-[//]: # (| | 14:30 | *&#40;continued&#41;* | *&#40;continued&#41;* | *&#40;continued&#41;* | | *&#40;continued&#41;* | *&#40;continued&#41;* |)
-
-[//]: # (| | 15:00 | Outbreak scenario overview | *&#40;continued&#41;* | *&#40;continued&#41;* | | *&#40;continued&#41;* | *&#40;continued&#41;* |)
-
-[//]: # (| **Break** | 15:40 | | | | | | |)
-
-[//]: # (| **PM 2** | 16:00 | Overview of week/Group allocation | Lab session 3 cont'd | Sequencing monitoring, RAMPART, diagnosing problems, laptop bootcamp | | Computational session 2 cont'd | Discussion session 3: use of genomic data for real time epidemiology |)
-
-[//]: # (| | 16:30 | Lab session 1 &#40;samples, samplesheet, multiplex PCR&#41; | *&#40;continued&#41;* | *&#40;continued&#41;* | | *&#40;continued&#41;* | *&#40;continued&#41;* |)
-
-[//]: # (| | 17:00 | *&#40;continued&#41;* | *&#40;continued&#41;* | *&#40;continued&#41;* | | *&#40;continued&#41;* | Wrap up, Certificates, and awards |)
-
-[//]: # (| | 17:30 | *&#40;continued&#41;* | *&#40;continued&#41;* | *&#40;continued&#41;* | | *&#40;continued&#41;* | *&#40;continued&#41;* |)
-
-[//]: # (| **End of day** | 18:00 | | | | | | Feedback collection |)
-
-[//]: # (| | 18:30 | | | | | | |)
-
-[//]: # ()
-[//]: # (**Note:** Sessions marked with *&#40;continued&#41;* indicate that the activity spans multiple time slots. Day 3 &#40;Saturday&#41; and Day 4 &#40;Monday&#41; are separated by a day off &#40;Sunday&#41;.)
-
 ### ***Requirements***
 
 The participants will require a laptop computer for individual or shared use.
